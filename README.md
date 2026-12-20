@@ -2,6 +2,9 @@
 
 # FogSight AI
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-FFB000?style=for-the-badge&logo=netlify&logoColor=black)](https://fogsight-ai.netlify.app/)
+[![Project Showcase](https://img.shields.io/badge/Project_Showcase-171717?style=for-the-badge&logo=github&logoColor=white)](https://fogsight-ai.netlify.app/about)
+
 **Clarity in Every Frame.** FogSight AI is a mobile-first camera and editing studio that enhances visible detail in fog. It runs a locally trained neural network in the browser and applies its corrections to the original camera frame. Photos and video stay on your device unless you choose to share them.
 
 [Quick start](#local-development) · [Architecture](#how-frames-move) · [Benchmarks](#historical-performance-and-future-work) · [Model provenance](MODEL_SETUP.md) · [Feature status](FEATURE_STATUS.md)
