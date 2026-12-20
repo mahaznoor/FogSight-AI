@@ -1,0 +1,51 @@
+﻿.fs-media {
+  width:min(100% - 24px,560px);
+  max-height:90dvh;
+  box-sizing:border-box;
+  overflow:auto;
+  background:#101010;
+  color:#fff;
+  border:0;
+  border-radius:24px;
+  padding:16px;
+  margin:auto;
+  font-size:14px;
+  overscroll-behavior:contain;
+}
+.fs-media::backdrop {background:#000c}
+.fs-media header,.fs-media footer {display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.fs-media header {margin-bottom:12px}
+.fs-media footer {justify-content:center}
+.fs-media :is(button,a) {
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  min-height:44px;min-width:44px;padding:8px 12px;background:#242424;
+  border:0;border-radius:16px;color:#fff;text-decoration:none;font-weight:550;font-size:13px;cursor:pointer
+}
+.fs-media svg {width:18px;height:18px}
+.fs-media button:disabled {opacity:.45;cursor:default}
+.fs-media button.main {background:#ffb000;color:#050505}
+.fs-media button.danger {color:#f87171}
+.fs-media :is(img,video) {display:block;object-fit:contain;max-height:52dvh;width:100%;border-radius:12px;background:#050505}
+.fs-media p,.fs-media small {display:block;text-align:center;color:#a1a1aa;font-size:12px;line-height:1.6;margin:12px 0;overflow-wrap:anywhere}
+.fs-media small {margin-bottom:0;color:#fbbf24}
+.fs-media-grid {display:grid;grid-template-columns:repeat(auto-fill,minmax(108px,1fr));gap:8px;margin:16px 0}
+.fs-media-grid>div {position:relative}
+.fs-media-grid button {padding:0;width:100%;aspect-ratio:1}
+.fs-media-grid img {max-height:none}
+.fs-media-grid svg {position:absolute;bottom:8px;left:8px;filter:drop-shadow(0 1px 2px #000)}
+.fs-media-grid input {position:absolute;right:6px;top:6px;width:26px;height:26px;accent-color:#ffb000}
+.fs-media-notice {position:fixed;z-index:100;top:20%;inset-inline:16px;margin:auto;width:fit-content;max-width:90%;padding:12px;background:#1a1a1a;color:#fbbf24;border-radius:12px;font-size:14px}
+.fs-media .fs-media-notice {position:static;margin-bottom:10px}
+
+.fs-record-options label {display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:48px}
+.fs-record-options select {max-width:57%;background:#222;color:white;padding:8px;border-radius:10px}
+.fs-record-options input {width:22px;height:22px;accent-color:#ffb000}
+.fs-browse {display:flex;align-items:center;justify-content:center;gap:5px;flex-wrap:wrap;font-size:13px}
+.fs-browse button {padding:8px}
+.fs-browse button[aria-pressed=true] {background:#ffb000;color:#050505}
+.fs-browse:dir(rtl) svg {transform:rotate(180deg)}
+.fs-preview {touch-action:pan-y pinch-zoom}
+.fs-media.fs-expanded {margin:0;max-height:100dvh;height:100dvh;max-width:100%;width:100%;border-radius:0;background:#050505;padding-top:max(12px,env(safe-area-inset-top));padding-bottom:max(12px,env(safe-area-inset-bottom))}
+.fs-expanded .fs-preview :is(video,img) {height:calc(100dvh - 136px);max-height:none}
+.fs-media header strong {margin-inline-end:auto}
+.fs-media-grid button img {aspect-ratio:1;object-fit:cover}

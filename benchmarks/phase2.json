@@ -1,0 +1,975 @@
+{
+  "before": [
+    {
+      "label": "before",
+      "engine": "aodnet",
+      "seconds": 8,
+      "n": 61,
+      "widths": [
+        320
+      ],
+      "fps": 10.22,
+      "worker": 70.08,
+      "infer": 41.37,
+      "capture": 5.88,
+      "present": 0.1,
+      "total": 76.41,
+      "renderer": "drawArrays",
+      "p95": 114.4,
+      "privateMiB": 396
+    },
+    {
+      "label": "before",
+      "engine": "aodnet",
+      "seconds": 17,
+      "n": 27,
+      "widths": [
+        480
+      ],
+      "fps": 4.41,
+      "worker": 196.95,
+      "infer": 118.56,
+      "capture": 11.72,
+      "present": 0.14,
+      "total": 209.9,
+      "renderer": "drawArrays",
+      "p95": 334.2,
+      "privateMiB": 448
+    },
+    {
+      "label": "before",
+      "engine": "aodnet",
+      "seconds": 27,
+      "n": 13,
+      "widths": [
+        640
+      ],
+      "fps": 2.11,
+      "worker": 449.07,
+      "infer": 269.02,
+      "capture": 13.82,
+      "present": 0.72,
+      "total": 464.02,
+      "renderer": "drawArrays",
+      "p95": 648.9,
+      "privateMiB": 398
+    },
+    {
+      "label": "before",
+      "engine": "aodnet",
+      "seconds": 35,
+      "n": 6,
+      "widths": [
+        1280
+      ],
+      "fps": 0.94,
+      "worker": 1010.45,
+      "infer": 580.93,
+      "capture": 9.13,
+      "present": 2.32,
+      "total": 1023.02,
+      "renderer": "drawArrays",
+      "p95": 1129.3,
+      "privateMiB": 559
+    },
+    {
+      "label": "before",
+      "engine": "classical",
+      "seconds": 44,
+      "n": 81,
+      "widths": [
+        320
+      ],
+      "fps": 13.41,
+      "worker": 47.47,
+      "infer": 0,
+      "capture": 7.1,
+      "present": 0.13,
+      "total": 55.04,
+      "renderer": "drawArrays",
+      "p95": 71.5,
+      "privateMiB": 285
+    },
+    {
+      "label": "before",
+      "engine": "classical",
+      "seconds": 53,
+      "n": 45,
+      "widths": [
+        480
+      ],
+      "fps": 7.45,
+      "worker": 102.57,
+      "infer": 0,
+      "capture": 9.77,
+      "present": 0.15,
+      "total": 112.96,
+      "renderer": "drawArrays",
+      "p95": 130.2,
+      "privateMiB": 281
+    },
+    {
+      "label": "before",
+      "engine": "classical",
+      "seconds": 61,
+      "n": 29,
+      "widths": [
+        640
+      ],
+      "fps": 4.69,
+      "worker": 183.39,
+      "infer": 0,
+      "capture": 9.39,
+      "present": 0.22,
+      "total": 193.54,
+      "renderer": "drawArrays",
+      "p95": 212.5,
+      "privateMiB": 281
+    },
+    {
+      "label": "before",
+      "engine": "classical",
+      "seconds": 70,
+      "n": 8,
+      "widths": [
+        1280
+      ],
+      "fps": 1.35,
+      "worker": 714.99,
+      "infer": 0,
+      "capture": 10.84,
+      "present": 0.51,
+      "total": 727.59,
+      "renderer": "drawArrays",
+      "p95": 837.3,
+      "privateMiB": 357
+    }
+  ],
+  "phase2": [
+    {
+      "label": "phase2",
+      "engine": "aodnet",
+      "seconds": 8,
+      "n": 164,
+      "widths": [
+        320
+      ],
+      "fps": 27.32,
+      "worker": 26.68,
+      "infer": 21.3,
+      "capture": 7.1,
+      "present": 0.16,
+      "total": 34.33,
+      "renderer": "drawArrays",
+      "p95": 53.15,
+      "privateMiB": 422
+    },
+    {
+      "label": "phase2",
+      "engine": "aodnet",
+      "seconds": 17,
+      "n": 97,
+      "widths": [
+        480
+      ],
+      "fps": 16.27,
+      "worker": 50.64,
+      "infer": 39.79,
+      "capture": 10,
+      "present": 0.19,
+      "total": 61.32,
+      "renderer": "drawArrays",
+      "p95": 88.54,
+      "privateMiB": 413
+    },
+    {
+      "label": "phase2",
+      "engine": "aodnet",
+      "seconds": 26,
+      "n": 61,
+      "widths": [
+        640
+      ],
+      "fps": 10.12,
+      "worker": 89.49,
+      "infer": 73.58,
+      "capture": 8.48,
+      "present": 0.31,
+      "total": 98.65,
+      "renderer": "drawArrays",
+      "p95": 118.27,
+      "privateMiB": 412
+    },
+    {
+      "label": "phase2",
+      "engine": "aodnet",
+      "seconds": 36,
+      "n": 16,
+      "widths": [
+        1280
+      ],
+      "fps": 2.69,
+      "worker": 358.8,
+      "infer": 291.29,
+      "capture": 9.89,
+      "present": 0.79,
+      "total": 370.02,
+      "renderer": "drawArrays",
+      "p95": 514.25,
+      "privateMiB": 537
+    },
+    {
+      "label": "phase2",
+      "engine": "classical",
+      "seconds": 45,
+      "n": 179,
+      "widths": [
+        320
+      ],
+      "fps": 29.78,
+      "worker": 11.56,
+      "infer": 0,
+      "capture": 5.08,
+      "present": 0.11,
+      "total": 17.03,
+      "renderer": "drawArrays",
+      "p95": 29.07,
+      "privateMiB": 303
+    },
+    {
+      "label": "phase2",
+      "engine": "classical",
+      "seconds": 54,
+      "n": 173,
+      "widths": [
+        480
+      ],
+      "fps": 28.74,
+      "worker": 25.81,
+      "infer": 0,
+      "capture": 6.75,
+      "present": 0.14,
+      "total": 33.05,
+      "renderer": "drawArrays",
+      "p95": 38.53,
+      "privateMiB": 293
+    },
+    {
+      "label": "phase2",
+      "engine": "classical",
+      "seconds": 63,
+      "n": 96,
+      "widths": [
+        640
+      ],
+      "fps": 15.91,
+      "worker": 54.4,
+      "infer": 0,
+      "capture": 7.76,
+      "present": 0.22,
+      "total": 62.85,
+      "renderer": "drawArrays",
+      "p95": 83.92,
+      "privateMiB": 278
+    },
+    {
+      "label": "phase2",
+      "engine": "classical",
+      "seconds": 72,
+      "n": 34,
+      "widths": [
+        1280
+      ],
+      "fps": 5.81,
+      "worker": 163.77,
+      "infer": 0,
+      "capture": 7.24,
+      "present": 0.57,
+      "total": 172.18,
+      "renderer": "drawArrays",
+      "p95": 190.03,
+      "privateMiB": 309
+    }
+  ],
+  "soak": [
+    {
+      "label": "soak",
+      "engine": "aodnet",
+      "seconds": 32,
+      "n": 726,
+      "widths": [
+        480,
+        320
+      ],
+      "fps": 24.22,
+      "worker": 31.02,
+      "infer": 24.75,
+      "capture": 8.24,
+      "present": 0.18,
+      "total": 39.91,
+      "renderer": "drawArrays",
+      "p95": 61.36,
+      "privateMiB": 394
+    },
+    {
+      "label": "soak",
+      "engine": "aodnet",
+      "seconds": 64,
+      "n": 886,
+      "widths": [
+        320
+      ],
+      "fps": 28.06,
+      "worker": 23.23,
+      "infer": 18.61,
+      "capture": 6.97,
+      "present": 0.14,
+      "total": 30.72,
+      "renderer": "drawArrays",
+      "p95": 47.72,
+      "privateMiB": 401
+    },
+    {
+      "label": "soak",
+      "engine": "aodnet",
+      "seconds": 95,
+      "n": 909,
+      "widths": [
+        320
+      ],
+      "fps": 29.17,
+      "worker": 21.87,
+      "infer": 17.5,
+      "capture": 6.84,
+      "present": 0.14,
+      "total": 29.16,
+      "renderer": "drawArrays",
+      "p95": 41.99,
+      "privateMiB": 410
+    },
+    {
+      "label": "soak",
+      "engine": "aodnet",
+      "seconds": 126,
+      "n": 864,
+      "widths": [
+        320
+      ],
+      "fps": 27.9,
+      "worker": 23.11,
+      "infer": 18.45,
+      "capture": 7.13,
+      "present": 0.14,
+      "total": 30.75,
+      "renderer": "drawArrays",
+      "p95": 41.21,
+      "privateMiB": 403
+    },
+    {
+      "label": "soak",
+      "engine": "aodnet",
+      "seconds": 157,
+      "n": 868,
+      "widths": [
+        320
+      ],
+      "fps": 27.77,
+      "worker": 26.03,
+      "infer": 20.61,
+      "capture": 7.71,
+      "present": 0.15,
+      "total": 34.23,
+      "renderer": "drawArrays",
+      "p95": 45.09,
+      "privateMiB": 398
+    },
+    {
+      "label": "soak",
+      "engine": "aodnet",
+      "seconds": 189,
+      "n": 912,
+      "widths": [
+        320
+      ],
+      "fps": 28.91,
+      "worker": 23.1,
+      "infer": 18.49,
+      "capture": 7.04,
+      "present": 0.14,
+      "total": 30.63,
+      "renderer": "drawArrays",
+      "p95": 41.75,
+      "privateMiB": 408
+    },
+    {
+      "label": "soak",
+      "engine": "aodnet",
+      "seconds": 220,
+      "n": 927,
+      "widths": [
+        320
+      ],
+      "fps": 29.99,
+      "worker": 19.83,
+      "infer": 15.99,
+      "capture": 6.39,
+      "present": 0.13,
+      "total": 26.64,
+      "renderer": "drawArrays",
+      "p95": 33.08,
+      "privateMiB": 402
+    },
+    {
+      "label": "soak",
+      "engine": "aodnet",
+      "seconds": 251,
+      "n": 920,
+      "widths": [
+        320
+      ],
+      "fps": 29.76,
+      "worker": 20.47,
+      "infer": 16.47,
+      "capture": 6.59,
+      "present": 0.13,
+      "total": 27.48,
+      "renderer": "drawArrays",
+      "p95": 34.09,
+      "privateMiB": 394
+    },
+    {
+      "label": "soak",
+      "engine": "aodnet",
+      "seconds": 282,
+      "n": 918,
+      "widths": [
+        320
+      ],
+      "fps": 29.64,
+      "worker": 22.13,
+      "infer": 17.79,
+      "capture": 6.89,
+      "present": 0.14,
+      "total": 29.48,
+      "renderer": "drawArrays",
+      "p95": 35.97,
+      "privateMiB": 407
+    },
+    {
+      "label": "soak",
+      "engine": "aodnet",
+      "seconds": 312,
+      "n": 920,
+      "widths": [
+        320
+      ],
+      "fps": 29.79,
+      "worker": 21,
+      "infer": 16.89,
+      "capture": 6.63,
+      "present": 0.14,
+      "total": 28.05,
+      "renderer": "drawArrays",
+      "p95": 35.28,
+      "privateMiB": 409
+    },
+    {
+      "label": "soak",
+      "engine": "aodnet",
+      "seconds": 343,
+      "n": 921,
+      "widths": [
+        320
+      ],
+      "fps": 29.7,
+      "worker": 20.95,
+      "infer": 16.8,
+      "capture": 6.68,
+      "present": 0.14,
+      "total": 28.06,
+      "renderer": "drawArrays",
+      "p95": 35.85,
+      "privateMiB": 405
+    },
+    {
+      "label": "soak",
+      "engine": "aodnet",
+      "seconds": 374,
+      "n": 921,
+      "widths": [
+        320
+      ],
+      "fps": 29.79,
+      "worker": 21.38,
+      "infer": 17.22,
+      "capture": 6.75,
+      "present": 0.14,
+      "total": 28.55,
+      "renderer": "drawArrays",
+      "p95": 36.01,
+      "privateMiB": 405
+    },
+    {
+      "label": "soak",
+      "engine": "aodnet",
+      "seconds": 405,
+      "n": 922,
+      "widths": [
+        320
+      ],
+      "fps": 29.75,
+      "worker": 20.53,
+      "infer": 16.5,
+      "capture": 6.62,
+      "present": 0.14,
+      "total": 27.58,
+      "renderer": "drawArrays",
+      "p95": 36.06,
+      "privateMiB": 404
+    },
+    {
+      "label": "soak",
+      "engine": "aodnet",
+      "seconds": 436,
+      "n": 919,
+      "widths": [
+        320
+      ],
+      "fps": 29.73,
+      "worker": 20.53,
+      "infer": 16.48,
+      "capture": 6.69,
+      "present": 0.14,
+      "total": 27.63,
+      "renderer": "drawArrays",
+      "p95": 35.74,
+      "privateMiB": 403
+    },
+    {
+      "label": "soak",
+      "engine": "aodnet",
+      "seconds": 467,
+      "n": 921,
+      "widths": [
+        320
+      ],
+      "fps": 29.77,
+      "worker": 21.27,
+      "infer": 17.09,
+      "capture": 6.82,
+      "present": 0.13,
+      "total": 28.51,
+      "renderer": "drawArrays",
+      "p95": 34.93,
+      "privateMiB": 405
+    },
+    {
+      "label": "soak",
+      "engine": "aodnet",
+      "seconds": 498,
+      "n": 925,
+      "widths": [
+        320
+      ],
+      "fps": 29.86,
+      "worker": 20.81,
+      "infer": 16.73,
+      "capture": 6.63,
+      "present": 0.13,
+      "total": 27.88,
+      "renderer": "drawArrays",
+      "p95": 34.47,
+      "privateMiB": 415
+    },
+    {
+      "label": "soak",
+      "engine": "aodnet",
+      "seconds": 529,
+      "n": 905,
+      "widths": [
+        320
+      ],
+      "fps": 29.23,
+      "worker": 22.47,
+      "infer": 17.99,
+      "capture": 6.98,
+      "present": 0.14,
+      "total": 29.9,
+      "renderer": "drawArrays",
+      "p95": 38.76,
+      "privateMiB": 406
+    },
+    {
+      "label": "soak",
+      "engine": "aodnet",
+      "seconds": 560,
+      "n": 905,
+      "widths": [
+        320
+      ],
+      "fps": 29.04,
+      "worker": 23.97,
+      "infer": 19.19,
+      "capture": 7.52,
+      "present": 0.15,
+      "total": 31.95,
+      "renderer": "drawArrays",
+      "p95": 38.99,
+      "privateMiB": 396
+    },
+    {
+      "label": "soak",
+      "engine": "aodnet",
+      "seconds": 591,
+      "n": 926,
+      "widths": [
+        320
+      ],
+      "fps": 29.84,
+      "worker": 19.37,
+      "infer": 15.6,
+      "capture": 6.4,
+      "present": 0.14,
+      "total": 26.19,
+      "renderer": "drawArrays",
+      "p95": 32.69,
+      "privateMiB": 392
+    },
+    {
+      "label": "soak",
+      "engine": "aodnet",
+      "seconds": 623,
+      "n": 923,
+      "widths": [
+        320
+      ],
+      "fps": 29.7,
+      "worker": 19.09,
+      "infer": 15.37,
+      "capture": 6.39,
+      "present": 0.13,
+      "total": 25.88,
+      "renderer": "drawArrays",
+      "p95": 33.88,
+      "privateMiB": 399
+    },
+    {
+      "label": "soak",
+      "engine": "aodnet",
+      "seconds": 654,
+      "n": 886,
+      "widths": [
+        320
+      ],
+      "fps": 28.59,
+      "worker": 23.08,
+      "infer": 18.52,
+      "capture": 7.1,
+      "present": 0.14,
+      "total": 30.64,
+      "renderer": "drawArrays",
+      "p95": 42.31,
+      "privateMiB": 390
+    },
+    {
+      "label": "soak",
+      "engine": "aodnet",
+      "seconds": 685,
+      "n": 920,
+      "widths": [
+        320
+      ],
+      "fps": 29.51,
+      "worker": 22.8,
+      "infer": 18.26,
+      "capture": 7.07,
+      "present": 0.14,
+      "total": 30.35,
+      "renderer": "drawArrays",
+      "p95": 37.43,
+      "privateMiB": 392
+    },
+    {
+      "label": "soak",
+      "engine": "aodnet",
+      "seconds": 716,
+      "n": 920,
+      "widths": [
+        320
+      ],
+      "fps": 29.62,
+      "worker": 22.85,
+      "infer": 18.38,
+      "capture": 7.05,
+      "present": 0.14,
+      "total": 30.37,
+      "renderer": "drawArrays",
+      "p95": 36.7,
+      "privateMiB": 391
+    },
+    {
+      "label": "soak",
+      "engine": "aodnet",
+      "seconds": 747,
+      "n": 919,
+      "widths": [
+        320
+      ],
+      "fps": 29.59,
+      "worker": 22.28,
+      "infer": 17.87,
+      "capture": 7.08,
+      "present": 0.14,
+      "total": 29.81,
+      "renderer": "drawArrays",
+      "p95": 37.09,
+      "privateMiB": 398
+    },
+    {
+      "label": "soak",
+      "engine": "aodnet",
+      "seconds": 778,
+      "n": 906,
+      "widths": [
+        320
+      ],
+      "fps": 29.12,
+      "worker": 23.1,
+      "infer": 18.66,
+      "capture": 7.11,
+      "present": 0.14,
+      "total": 30.67,
+      "renderer": "drawArrays",
+      "p95": 37.44,
+      "privateMiB": 411
+    },
+    {
+      "label": "soak",
+      "engine": "aodnet",
+      "seconds": 809,
+      "n": 918,
+      "widths": [
+        320
+      ],
+      "fps": 29.54,
+      "worker": 22.94,
+      "infer": 18.4,
+      "capture": 7.07,
+      "present": 0.14,
+      "total": 30.46,
+      "renderer": "drawArrays",
+      "p95": 36.73,
+      "privateMiB": 413
+    },
+    {
+      "label": "soak",
+      "engine": "aodnet",
+      "seconds": 840,
+      "n": 923,
+      "widths": [
+        320
+      ],
+      "fps": 29.7,
+      "worker": 22.75,
+      "infer": 18.28,
+      "capture": 7.05,
+      "present": 0.14,
+      "total": 30.24,
+      "renderer": "drawArrays",
+      "p95": 36.1,
+      "privateMiB": 392
+    },
+    {
+      "label": "soak",
+      "engine": "aodnet",
+      "seconds": 871,
+      "n": 924,
+      "widths": [
+        320
+      ],
+      "fps": 29.76,
+      "worker": 22.31,
+      "infer": 17.9,
+      "capture": 6.94,
+      "present": 0.14,
+      "total": 29.7,
+      "renderer": "drawArrays",
+      "p95": 34.94,
+      "privateMiB": 404
+    },
+    {
+      "label": "soak",
+      "engine": "aodnet",
+      "seconds": 902,
+      "n": 922,
+      "widths": [
+        320
+      ],
+      "fps": 29.69,
+      "worker": 22.62,
+      "infer": 18.23,
+      "capture": 7.07,
+      "present": 0.14,
+      "total": 30.12,
+      "renderer": "drawArrays",
+      "p95": 36.44,
+      "privateMiB": 408
+    }
+  ],
+  "gpuDefault": [
+    {
+      "label": "gpuDefault",
+      "engine": "aodnet",
+      "provider": "webgpu",
+      "seconds": 8,
+      "n": 72,
+      "widths": [
+        320
+      ],
+      "fps": 11.93,
+      "worker": 71.78,
+      "infer": 67.3,
+      "capture": 10.97,
+      "present": 0.15,
+      "total": 83.26,
+      "renderer": "drawArrays",
+      "p95": 98.59,
+      "privateMiB": 577
+    },
+    {
+      "label": "gpuDefault",
+      "engine": "aodnet",
+      "provider": "webgpu",
+      "seconds": 17,
+      "n": 36,
+      "widths": [
+        480
+      ],
+      "fps": 5.83,
+      "worker": 158.05,
+      "infer": 147.9,
+      "capture": 11.85,
+      "present": 0.2,
+      "total": 170.86,
+      "renderer": "drawArrays",
+      "p95": 228.12,
+      "privateMiB": 543
+    },
+    {
+      "label": "gpuDefault",
+      "engine": "aodnet",
+      "provider": "webgpu",
+      "seconds": 27,
+      "n": 24,
+      "widths": [
+        640
+      ],
+      "fps": 3.92,
+      "worker": 243.33,
+      "infer": 228.43,
+      "capture": 11.22,
+      "present": 0.23,
+      "total": 255.15,
+      "renderer": "drawArrays",
+      "p95": 287.34,
+      "privateMiB": 546
+    },
+    {
+      "label": "gpuDefault",
+      "engine": "aodnet",
+      "provider": "webgpu",
+      "seconds": 37,
+      "n": 7,
+      "widths": [
+        1280
+      ],
+      "fps": 1.07,
+      "worker": 934.17,
+      "infer": 875.69,
+      "capture": 14.79,
+      "present": 0.63,
+      "total": 949.95,
+      "renderer": "drawArrays",
+      "p95": 1042.11,
+      "privateMiB": 891
+    }
+  ],
+  "gpuNHWC": [
+    {
+      "label": "gpuNHWC",
+      "engine": "aodnet",
+      "provider": "webgpu",
+      "seconds": 8,
+      "n": 79,
+      "widths": [
+        320
+      ],
+      "fps": 13.04,
+      "worker": 66.24,
+      "infer": 62.35,
+      "capture": 9.93,
+      "present": 0.14,
+      "total": 76.62,
+      "renderer": "drawArrays",
+      "p95": 93.38,
+      "privateMiB": 509
+    },
+    {
+      "label": "gpuNHWC",
+      "engine": "aodnet",
+      "provider": "webgpu",
+      "seconds": 17,
+      "n": 40,
+      "widths": [
+        480
+      ],
+      "fps": 6.76,
+      "worker": 136.66,
+      "infer": 126.28,
+      "capture": 11.12,
+      "present": 0.18,
+      "total": 148.31,
+      "renderer": "drawArrays",
+      "p95": 166.59,
+      "privateMiB": 485
+    },
+    {
+      "label": "gpuNHWC",
+      "engine": "aodnet",
+      "provider": "webgpu",
+      "seconds": 27,
+      "n": 17,
+      "widths": [
+        640
+      ],
+      "fps": 2.77,
+      "worker": 343.72,
+      "infer": 323.51,
+      "capture": 15.04,
+      "present": 0.26,
+      "total": 359.58,
+      "renderer": "drawArrays",
+      "p95": 383.97,
+      "privateMiB": 556
+    },
+    {
+      "label": "gpuNHWC",
+      "engine": "aodnet",
+      "provider": "webgpu",
+      "seconds": 38,
+      "n": 6,
+      "widths": [
+        1280
+      ],
+      "fps": 1.06,
+      "worker": 920,
+      "infer": 862.36,
+      "capture": 15.25,
+      "present": 0.67,
+      "total": 936.42,
+      "renderer": "drawArrays",
+      "p95": 968.64,
+      "privateMiB": 875
+    }
+  ]
+}

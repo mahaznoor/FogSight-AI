@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="FogSight AI">
+<rect x="0" y="0" width="512" height="512" rx="0" fill="#050505"/>
+<path d="M84.42 268.0 A172 172 0 0 1 309.15 92.42" fill="none" stroke="#FFB000" stroke-linecap="round" stroke-width="36"/>
+<path d="M404.96 170.0 A172 172 0 0 1 427.58 268.0" fill="none" stroke="#FFB000" stroke-linecap="round" stroke-width="36"/>
+<circle cx="364" cy="122" r="21" fill="#FFC44D"/>
+<path d="M152.14 250.56 A104 104 0 0 1 359.86 250.56" fill="none" stroke="#FFC44D" stroke-linecap="round" stroke-width="29"/>
+<circle cx="256" cy="247" r="46" fill="#FFB000"/>
+<rect x="73" y="294" width="235" height="31" rx="16" fill="#FFB000"/>
+<rect x="330" y="294" width="109" height="31" rx="16" fill="#FFB000"/>
+<rect x="110" y="351" width="65" height="31" rx="16" fill="#FFC44D"/>
+<rect x="196" y="351" width="206" height="31" rx="16" fill="#FFC44D"/>
+<rect x="179" y="406" width="154" height="29" rx="15" fill="#FFB000"/>
+</svg>
